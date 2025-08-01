@@ -1,0 +1,46 @@
+{
+    "app_settings": {
+        "default_theme": "dark",
+        "default_color_theme": "blue",
+        "window_size": {
+            "width": 1200,
+            "height": 800
+        },
+        "min_window_size": {
+            "width": 1000,
+            "height": 600
+        }
+    },
+    "library_settings": {
+        "default_loan_period_days": 14,
+        "max_books_per_user": 5,
+        "allow_renewals": true,
+        "max_renewal_times": 2
+    },
+    "default_categories": [
+        "General",
+        "Fiction",
+        "Non-Fiction",
+        "Science",
+        "History",
+        "Biography",
+        "Programming",
+        "Mathematics",
+        "Literature",
+        "Art",
+        "Music",
+        "Philosophy"
+    ],
+    "user_types": [
+        "Student",
+        "Faculty",
+        "Staff",
+        "Admin"
+    ],
+    "search_types": [
+        "title",
+        "author",
+        "category",
+        "isbn"
+    ]
+}

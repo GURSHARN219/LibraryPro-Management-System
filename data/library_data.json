@@ -1,0 +1,123 @@
+{
+  "books": {
+    "The Hobbit": {
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "isbn": "978-0547928227",
+      "category": "Fiction",
+      "publication_year": 1937,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": [
+        {
+          "borrower": "gursharn",
+          "borrowed_date": "2025-08-01T10:32:42.396293",
+          "returned_date": "2025-08-01T10:32:53.534563"
+        }
+      ]
+    },
+    "1984": {
+      "title": "1984",
+      "author": "George Orwell",
+      "isbn": "978-0451524935",
+      "category": "Fiction",
+      "publication_year": 1949,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": []
+    },
+    "To Kill A Mockingbird": {
+      "title": "To Kill A Mockingbird",
+      "author": "Harper Lee",
+      "isbn": "978-0061120084",
+      "category": "Fiction",
+      "publication_year": 1960,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": []
+    },
+    "The Great Gatsby": {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "isbn": "978-0743273565",
+      "category": "Fiction",
+      "publication_year": 1925,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": []
+    },
+    "Python Programming": {
+      "title": "Python Programming",
+      "author": "John Zelle",
+      "isbn": "978-1590282755",
+      "category": "Programming",
+      "publication_year": 2016,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": []
+    },
+    "Clean Code": {
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "isbn": "978-0132350884",
+      "category": "Programming",
+      "publication_year": 2008,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": []
+    },
+    "A Brief History Of Time": {
+      "title": "A Brief History Of Time",
+      "author": "Stephen Hawking",
+      "isbn": "978-0553380163",
+      "category": "Science",
+      "publication_year": 1988,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": []
+    },
+    "The Discovery Of India": {
+      "title": "The Discovery Of India",
+      "author": "Jawaharlal Nehru",
+      "isbn": "978-0143031031",
+      "category": "History",
+      "publication_year": 1946,
+      "description": "",
+      "status": "Available",
+      "borrower": null,
+      "borrowed_date": null,
+      "due_date": null,
+      "borrow_history": []
+    }
+  },
+  "categories": [
+    "Fiction",
+    "Programming",
+    "General",
+    "Non-Fiction",
+    "History",
+    "Biography",
+    "Science"
+  ]
+}
